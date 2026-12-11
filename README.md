@@ -37,6 +37,7 @@ Python 3.12.13 was also used for figure generation, primarily with:
 - Matplotlib 3.10.9
 - NumPy 2.4.4
 - pandas 3.0.2
+- Pillow 13.0.0
 
 ## Tested operating systems and hardware
 - **Operating systems tested:** Windows 11
