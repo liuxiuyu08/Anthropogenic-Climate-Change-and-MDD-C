@@ -36,6 +36,10 @@ Python 3.12.13 was also used for figure generation, primarily with:
 - NumPy 2.4.4
 - pandas 3.0.2
 
+## Tested operating systems and hardware
+- **Operating systems tested:** Windows 11
+- **Hardware requirements:** No non-standard hardware is required. All analyses run on a standard desktop computer.
+- **Typical install time:** Approximately 30-80 minutes on a standard desktop computer.
 
 
 ### Restrictions on redistribution
