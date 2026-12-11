@@ -26,6 +26,8 @@ are provided in Supplementary Table S1.
 
 ## Software environment
 
+Data preprocessing was performed in Stata 15.1.
+
 Statistical analyses were performed in R 4.6.1. The main packages were:
 - fixest 0.14.2: fixed-effects regression and statistical inference.
 - data.table 1.18.6.1 and dplyr 1.2.1: data processing.
